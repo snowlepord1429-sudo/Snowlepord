@@ -163,3 +163,49 @@ export function CaseCraft() {
     </section>
   )
 }
+
+I want to improve my existing CaseCraft website.
+
+Do NOT redesign or remove my existing tools.
+
+Create separate SEO-friendly pages/routes for each existing tool:
+
+1. Uppercase Converter
+2. Lowercase Converter
+3. Title Case Converter
+4. camelCase Converter
+5. PascalCase Converter
+6. snake_case Converter
+7. kebab-case Converter
+8. JSON Formatter
+9. JSON Minifier
+10. Base64 Encoder
+11. Base64 Decoder
+12. URL Encoder
+13. URL Decoder
+14. Text Counter
+15. Remove Duplicate Lines
+
+Each tool should have its own URL, for example:
+ /json-formatter
+ /json-minifier
+ /base64-encoder
+ /camelcase-converter
+
+Reuse the existing CaseCraft functionality. Do not create duplicate converter logic.
+
+For each page:
+- Keep the existing CaseCraft design
+- Put the working tool at the top
+- Add a clear H1
+- Add a short explanation
+- Add examples
+- Add an FAQ section
+- Add links to related CaseCraft tools
+- Add SEO-friendly title and meta description
+- Make every page mobile-friendly
+- Make sure all routes work correctly when deployed on Vercel
+
+Keep the existing homepage unchanged except for adding links to these new tool pages.
+
+Before making changes, inspect the existing project and use the current components and functionality wherever possible.
